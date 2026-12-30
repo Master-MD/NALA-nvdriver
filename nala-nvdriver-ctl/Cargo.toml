@@ -1,0 +1,18 @@
+[workspace]
+
+[package]
+name = "nala-nvdriver-ctl"
+version = "2.0.0"
+edition = "2024"
+license = "MIT"
+description = "Pure Safe Rust Control-Plane, Hardware Hard-Lock Guard, Pre-Flight Dry-Run Diff, Zero-PII Telemetry, 12-Tool MCP Server & AAA 2-Click Cockpit for NALA-nvdriver (Upstream v0.5.0)"
+repository = "https://github.com/Master-MD/NALA-nvdriver"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "symbols"
+overflow-checks = true

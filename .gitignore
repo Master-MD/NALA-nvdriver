@@ -37,3 +37,7 @@ __pycache__/
 /captures/*.stdout
 /captures/*.stderr
 reports/ac-unplug-stock/
+
+# NALA Pure Safe Rust Control-Plane build artifacts
+nala-nvdriver-ctl/target/
+dist/
